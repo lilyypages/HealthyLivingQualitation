@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.10.1/lottie.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+</head>
+<body> 
+    <header>
+        <div class="navbar">
+            <div class="logo">
+                <a href="index.html"><img src="image/logo.png"></a>
+            </div>
+            <nav class="navigation">
+                <div class="menu-box">
+                <a href="">Home</a>
+                <a href="">About</a>
+                <a href="">Product</a>
+                <a href="">Contact</a> </div>
+            </nav>
+            <div class="Login">
+                <button class="btnLogin-popup">Login</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="wrapper">
+        <span class="icon-close"><ion-icon name="close-outline"></ion-icon></span>
+
+        <div class="form-box login">
+            <h2>Login</h2>
+                <form id="login-form" action="#">
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail-outline"></ion-icon></span>
+                    <input type="email" required>
+                    <label>Email</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed-outline"></ion-icon></span>
+                    <input type="password" required>
+                    <label>Password</label>
+                </div>
+                <div class="remember-forgot">
+                    <label><input type="checkbox"> Remember me</label>
+                    <a href="#">Forgot Password</a>
+                </div>
+                <button type="submit" class="btn">Login</button>
+                <div class="login-register">
+                    <p>Don't have an account? <a 
+                        href="#" 
+                        class="register-link">Register</a></p>
+                </div>
+            </form>
+        </div>
+
+        <div class="form-box register">
+            <h2>Registration</h2>
+                <form id="register-form" action="#">
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="person-outline"></ion-icon></ion-icon></span>
+                    <input type="text" required>
+                    <label>Username</label>
+                </div>
+
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail-outline"></ion-icon></span>
+                    <input type="email" required>
+                    <label>Email</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed-outline"></ion-icon></span>
+                    <input type="password" required>
+                    <label>Password</label>
+                </div>
+                <div class="remember-forgot">
+                    <label><input type="checkbox"> I agree to the terms & conditions</label>
+
+                </div>
+                <button type="submit" class="btn">Register</button>
+                <div class="login-register">
+                    <p>Already have an account? <a 
+                        href="#" 
+                        class="login-link">Login</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- untuk home page nya -->
+    <div class="home" id="home">
+        <div class="content">
+            <div class="row">
+                <H2>Grow your habits <br>grow your life</H2>
+                <H3>Small steps to healthy living.</H3>
+                <p>Welcome to HELLOW (Healthy Living Qualitation)
+                    <br> your smart companion for building better habits, tracking your wellness, and living your healthiest life.</p>
+                <a href="#" class="btn">Join the Journey →</a> 
+            </div>
+        </div>
+        <div class="image">
+            <div id="plantAnimation" class="growing-plant"></div>
+        </div>
+    </div>
+
+
+<!-- about pagenya -->
+    <div class="about" id="about">
+            <h1 class="heading"> What is Hellow? </h1>
+                <div class="center-text">
+                    <i>Your Fun, Friendly Guide to a Healthier Life 🌱</i>
+                </div>
+            <p>Hellow is a habit-building and health-tracking platform <br> to make wellness feel simple, rewarding, and even a little playful.</p>
+            <div class="row">
+                <img src="image/modelapp.png" alt="">
+            <div class="content">
+                <p>Unlike strict diet apps or overwhelming fitness trackers, Hellow helps you: </p>
+                <p>🌿 Grow healthy habits at your own pace.</p>
+                <p>📊 Track progress visually with GrowGreen.</p>
+                <p>🎓 Learn bite-sized wellness tips through WELLBE’s.</p>
+                <p>💬 Get gentle guidance via Hellow Care’s.</p>
+                <i>No guilt, no complexity, just a brighter, healthier you, one small step at a time.</i>
+                <br>
+                <a href="#" class="btn">Ready to grow? Start Your Journey</a>
+            </div>
+            </div>
+    </div>
+
+    <div class="AboutUs" id="about">
+            <h1 class="heading"> Why Hellow Exists? </h1>
+                <div class="center-text">
+                    <i>"Hellow started with a simple question: Why does health feel so hard?"</i>
+                </div>
+            <p>
+                In 2024, our team of health enthusiasts, designers, and tech nerds noticed a gap: <br> most apps either overwhelm users with 
+                complex data or fail to make habit-building fun. <br> We wanted to create a space where health feels approachable, visual, 
+                <br> and rewarding like nurturing a plant but for your life!.
+                <br> Thus, Hellow was born: a gamified well-being platform that helps you grow healthier habits <br> while watching your progress blossom.
+            </p>
+            <div class="row">
+
+            </div>
+    </div>
+    
+<!-- featurs pagenya-->
+
+<section class="Judul-OurProducts">
+    <h2>Our Product</h2>
+</section>
+
+    <section class="features">
+  <!-- Card 1: WELLBE -->
+  <div class="card card-1">
+    <div class="icon">📚</div>
+    <h3>WELLBE</h3>
+    <p>Well-being education platform.</p>
+    <button>Explore Modules</button>
+  </div>
+
+  <!-- Card 2: GrowGreen -->
+  <div class="card card-2">
+    <div class="icon">🌱</div>
+    <h3>GrowGreen</h3>
+    <p>Gamified plant tracker.</p>
+    <button>Track Habits</button>
+  </div>
+
+  <!-- Card 3: Hellow Care -->
+  <div class="card card-3">
+    <div class="icon">💬</div>
+    <h3>Hellow Care</h3>
+    <p>Health chat assistant.</p>
+    <button>Ask Now</button>
+  </div>
+</section>
+
+
+<section class="learning-section">
+    <h1>Key Features</h1>
+    <h3>WELLBE - Well-Being Education Platform</h3>
+    <p>A learning hub with modules on: Nutrition, Mental Health, Sleep, Hydration & more.</p>
+
+    <div class="scroll-container">
+      <!-- VIDEO -->
+      <div class="card video">
+        <div class="card-front">
+          <span class="icon">🎥</span>
+          <h4>Learn with Video</h4>
+          <button class="learn-btn" onclick="location.href='#video'">Learn More</button>
+        </div>
+        <div class="card-preview video-preview">
+          <iframe
+            src="https://www.youtube.com/embed/lEXBxijQREo"
+            title="Wellness Video"
+            frameborder="0"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <!-- MODULE -->
+      <div class="card module">
+        <div class="card-front">
+          <span class="icon">📚</span>
+          <h4>Learn with Modules</h4>
+          <button class="learn-btn" onclick="location.href='#modules'">Learn More</button>
+        </div>
+        <div class="card-preview">
+          <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f" alt="Book Cover" />
+        </div>
+      </div>
+
+      <!-- ARTICLES -->
+      <div class="card article">
+        <div class="card-front">
+          <span class="icon">📝</span>
+          <h4>Learn with Articles</h4>
+          <button class="learn-btn" onclick="location.href='#articles'">Learn More</button>
+        </div>
+        <div class="card-preview">
+          <div class="paper-stack">
+            <div class="sheet"></div>
+            <div class="sheet"></div>
+            <div class="sheet"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUIZ -->
+      <div class="card quiz">
+        <div class="card-front">
+          <span class="icon">❓</span>
+          <h4>Learn with Quiz</h4>
+          <button class="learn-btn" onclick="location.href='#quiz'">Learn More</button>
+        </div>
+        <div class="card-preview">
+          <p><strong>Quick Quiz:</strong></p>
+          <p>How many hours of sleep are recommended for adults?</p>
+          <ul>
+            <li>6 hours</li>
+            <li><strong>7–9 hours</strong></li>
+            <li>10+ hours</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+<section class="Judul-GrowGreen">
+    <h3>GrowGreen - Health Tracking Plant</h3>
+    <p>Track your healthy habits like hydration, sleep, and activity to grow your own virtual plant.
+<br>Watch it thrive as you build consistent, daily wellness routines.</p>
+</section>
+
+<section class="plant-grow">
+        <h1>🌱 GrowGreen Plant Tracker</h1>
+        <p>Your plant grows as you complete healthy habits!</p>
+
+        <div class="plant-visual">
+            <div id="growthIcon"></div>
+        </div>
+
+        <div class="status-message" id="statusMessage">Keep going! Your plant is just starting to grow.</div>
+
+        <div class="health-metrics">
+            <div class="metric">
+                <h3>Hydration</h3>
+                <div class="progress-bar"><div class="progress" id="waterProgress"></div></div>
+                <p id="waterText">0/8 glasses</p>
+                <button onclick="logWater()">+ Water</button>
+            </div>
+            <div class="metric">
+                <h3>Sleep</h3>
+                <div class="progress-bar"><div class="progress" id="sleepProgress"></div></div>
+                <p id="sleepText">0/8 hours</p>
+                <button onclick="logSleep()">+ Sleep</button>
+            </div>
+            <div class="metric">
+                <h3>Activity</h3>
+                <div class="progress-bar"><div class="progress" id="activityProgress"></div></div>
+                <p id="activityText">0/10k steps</p>
+                <button onclick="logActivity()">+ Activity</button>
+            </div>
+        </div>
+    </section>
+
+
+    
+<section class="Judul-HellowCare">
+    <h3>Hellow Care - Online Health Consultation</h3>
+    <p>Chat with a virtual health assistant to get tips and ask about your habits.
+<br>A simple way to start your well-being journey with guidance anytime.</p>
+</section>
+
+<section class="health-chatbot-section">
+        <!-- Welcome Intro -->
+    <div class="chat-intro" id="chat-intro">
+      <div class="intro-icon">🌿</div>
+      <h2>Welcome to Hellow Care</h2>
+      <p>Your virtual health assistant is here to guide you with tips and habit checks. Ready to start?</p>
+      <button class="start-btn" id="start-chat-btn">Start Consultation</button>
+    </div>
+    <div class="chat-container">
+    <!-- Actual Chat -->
+        <div class="chat-box hidden" id="chat-box">
+        <div class="chat-header">
+            Hellow Care Assistant
+        </div>
+        <div class="chat-messages" id="chat-messages">
+            <!-- Messages will appear here -->
+        </div>
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="Type your message..." disabled>
+            <button class="send-btn" id="send-btn" disabled>→</button>
+        </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- Include these at the bottom of your existing HTML -->
+<link rel="stylesheet" href="chatbot.css">
+<script src="chatbot.js"></script>
+
+
+
+
+<section class="contact-section">
+  <div class="contact-container">
+    <!-- Contact Info -->
+    <div class="contact-info">
+      <h2>Contact Us</h2>
+      <p>We’d love to hear from you! Reach out for support or feedback 🌿</p>
+
+      <div class="info-item">
+        <i class="fas fa-envelope"></i>
+        <p><a href="mailto:contact@example.com">contact@example.com</a></p>
+      </div>
+
+      <div class="info-item">
+        <i class="fas fa-phone"></i>
+        <p><a href="tel:+1234567890">+1 (234) 567-890</a></p>
+      </div>
+
+      <div class="info-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <p>123 Garden Street, Bloomtown 🌸</p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="contact-form">
+      <h3>Send Us a Message</h3>
+      <form action="#" method="POST">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Your Name" required />
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+        <div class="form-group">
+          <input type="text" name="subject" placeholder="Subject" />
+        </div>
+        <div class="form-group">
+          <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit" class="submit-btn">🌱 Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+    <script src="script.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <script>
+    const anim = lottie.loadAnimation({
+        container: document.getElementById('plantAnimation'),
+        renderer: 'svg',
+        loop: false,
+        autoplay: false,
+        path: 'AnimationPlant.json'
+    });
+
+    // Set awal langsung ke bunga (frame terakhir)
+    anim.addEventListener('DOMLoaded', () => {
+        anim.goToAndStop(anim.totalFrames - 1, true);
+    });
+
+    const container = document.getElementById('plantAnimation');
+
+    // Trigger saat hover (tanpa klik)
+    container.addEventListener('mouseenter', () => {
+        anim.goToAndPlay(0, true); // Mulai dari tanah
+    });
+
+    // Pastikan tetap di bunga setelah selesai
+    anim.addEventListener('complete', () => {
+        anim.goToAndStop(anim.totalFrames - 1, true);
+    });
+    </script>
+
+
+    <script>
+    AOS.init({
+        duration: 800, // Animation duration (ms)
+        once: true,    // Only animate once
+    });
+    </script>
+
+
+</body>
